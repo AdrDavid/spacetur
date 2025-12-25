@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 
- @layer utilities {
+@layer utilities {
 
 
 
@@ -56,11 +56,9 @@
 }
 
 .crew-slide {
-    @apply opacity-0 scale-95 transition-all duration-700 ;
-  }
+  @apply opacity-0 scale-95 transition-all duration-700;
+}
 
-  .swiper-slide-active .crew-slide {
-    @apply opacity-100 scale-100;
-  }
-
-
+.swiper-slide-active .crew-slide {
+  @apply opacity-100 scale-100;
+}

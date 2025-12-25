@@ -58,7 +58,7 @@ export default function technology() {
 
                 <section className='flex lg:flex-row flex-col gap-10 items-center '>
                   <div className='flex flex-row lg:flex-col gap-6 mb-8 lg:justify-start justify-center'>
-                    {dataTech?.technology?.map((tech, idx) => (
+                    {dataTech?.technology?.map((_, idx) => (
                       <button
                         key={idx}
                         onClick={() => setCurrent(idx)}

@@ -1,4 +1,4 @@
-import React from 'react'
+
 import Header from '../components/Header'
 import bgDesktop from '../assets/home/background-home-desktop.jpg'
 import bgMobile from '../assets/home/background-home-mobile.jpg'

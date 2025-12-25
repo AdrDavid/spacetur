@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import logo from '../assets/shared/logo.svg'
 import hamb from '../assets/shared/icon-hamburger.svg'
 import closeIcon from '../assets/shared/icon-close.svg'
