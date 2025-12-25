@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+
+ @layer utilities {
+
+
+
+  .scrollbar-none {
+    -ms-overflow-style: none;
+    /* IE/Edge */
+    scrollbar-width: none;
+    /* Firefox */
+  }
+
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+    /* Chrome/Safari */
+  }
+
+
+  .font-inter {
+    font-family: var(--font-inter);
+  }
+
+  .font-roboto {
+    font-family: var(--font-roboto);
+  }
+
+  .font-roboto-condensed {
+    font-family: var(--font-roboto-condensed);
+  }
+}
+
+
+/* .swiper-button-next,
+.swiper-button-prev {
+  @apply !text-white rounded-full flex items-center justify-center;
+}
+
+.crew-pagination .swiper-button-next {
+  @apply -translate-x-[-30px];
+}
+
+.crew-pagination .swiper-button-next::after,
+.crew-pagination .swiper-button-prev::after {
+  @apply !text-white text-sm font-bold;
+} */
+
+
+.crew-pagination .swiper-pagination-bullet {
+  @apply !scale-200 !bg-white
+}
+
+.crew-pagination .swiper-pagination-bullet-active {
+  @apply !bg-white
+}
+
+.crew-slide {
+    @apply opacity-0 scale-95 transition-all duration-700 ;
+  }
+
+  .swiper-slide-active .crew-slide {
+    @apply opacity-100 scale-100;
+  }
+
+
